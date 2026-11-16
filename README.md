@@ -1,4 +1,4 @@
-#Grade 10 – First Term Labs
+Grade 10 – First Term Labs
 
 Welcome to the Grade 10 First Term Labs repository!
 
